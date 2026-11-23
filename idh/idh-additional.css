@@ -1,0 +1,45 @@
+/* Paste into Appearance > Customize > Additional CSS */
+:root{
+  /* TODO: set to the exact IDH brand blue (or point at your global color, e.g. var(--accent)) */
+  --idh-blue:#0b3d91;
+  --idh-blue-dark:#082a66;
+}
+
+/* Top bar / header overlay: green -> brand blue */
+.site-header,
+.main-navigation,
+.main-navigation .main-nav ul ul,
+.has-overlay-header .site-header,
+.gb-overlay-panel,
+.gb-overlay{ background-color:var(--idh-blue) !important; }
+/* If the green is a GB Overlay/Element, find its class in the editor and add it to the list above. */
+
+/* Sections */
+.idh-section{padding:70px 20px}
+.idh-dark{background:#111;color:#fff}
+.idh-dark h2,.idh-dark p,.idh-dark li{color:#fff}
+.idh-blue{background:linear-gradient(var(--idh-blue),var(--idh-blue-dark));color:#fff}
+.idh-blue h1,.idh-blue h2,.idh-blue p{color:#fff}
+.idh-pagehero{padding:90px 20px}
+.idh-h2{margin-bottom:.4em}
+
+/* Cards */
+.idh-grid{display:grid;gap:24px;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:40px}
+.idh-grid--3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.idh-card{background:#fff;color:#222;border:1px solid #e3e3e3;border-radius:14px;padding:28px;display:flex;flex-direction:column;box-shadow:0 4px 14px rgba(0,0,0,.06)}
+.idh-card h3{margin-top:0}
+.idh-card .wp-block-buttons{margin-top:auto;padding-top:16px}
+.idh-card__sub{color:var(--idh-blue);margin-bottom:.4em}
+.idh-stats .idh-card{text-align:center}
+.idh-stats .idh-card h3{font-size:2.4em;margin:0;color:var(--idh-blue)}
+.idh-btn .wp-block-button__link{background:var(--idh-blue);color:#fff;border-radius:10px;padding:12px 22px;font-weight:600}
+.idh-blue .idh-btn .wp-block-button__link,.idh-dark .idh-btn .wp-block-button__link{background:#fff;color:var(--idh-blue)}
+.idh-badge{display:inline-block;background:rgba(255,255,255,.15);border-radius:10px;padding:5px 15px}
+.idh-price{font-size:3.2em;line-height:1;margin:.2em 0}
+.idh-list{max-width:420px;margin:0 auto 1.5em;text-align:left}
+.idh-faq{border:1px solid #e3e3e3;border-radius:10px;padding:14px 18px;margin-bottom:12px}
+.idh-faq summary{font-weight:600;cursor:pointer}
+.idh-pagehero .wp-block-buttons,.idh-dark .wp-block-buttons,.idh-offer + .idh-dark .wp-block-buttons{justify-content:center}
+
+@media (max-width:1024px){.idh-grid,.idh-grid--3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:767px){.idh-grid,.idh-grid--3{grid-template-columns:1fr}.idh-section{padding:50px 16px}}
